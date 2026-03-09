@@ -9,6 +9,10 @@
 <body>
     
   <h2>Archivo de pruebas</h2>
+  
+  <?php 
+    echo 'como estas'
+  ?>
 
 
 </body>
